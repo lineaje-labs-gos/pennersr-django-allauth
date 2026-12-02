@@ -135,7 +135,7 @@ METADATA = dict(
     },
     tests_require=[],
     install_requires=[
-        "Django>=6.0.5",
+        "Django>=6.1.3",
         "python3-openid >= 3.0.8",
         "requests-oauthlib >= 0.3.0",
         "requests",
